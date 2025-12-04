@@ -1,0 +1,9 @@
+fastapi<1.0,>=0.110
+uvicorn[standard]<1.0,>=0.23
+
+[embeddings]
+sentence-transformers<3.0.0,>=2.7.0
+
+[ingestion]
+pypdf>=3.9
+openai-whisper>=20231117
